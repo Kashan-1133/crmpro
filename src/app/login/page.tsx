@@ -1,4 +1,3 @@
-
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -16,8 +15,10 @@ import { Label } from '@/components/ui/label';
 import { useToast } from '@/hooks/use-toast';
 import { useAuth } from '@/hooks/use-auth';
 import Link from 'next/link';
+import LoginClient from './LoginClient';
 
 export default function LoginPage() {
+  
   const router = useRouter();
   const searchParams = useSearchParams();
   const { login } = useAuth();
@@ -33,7 +34,6 @@ export default function LoginPage() {
       setRole(roleFromQuery);
     }
   }, [searchParams]);
-
 
   const handleLogin = () => {
     const result = login(email, password, role as 'influencer' | 'agency');
@@ -52,7 +52,9 @@ export default function LoginPage() {
     }
   };
 
-  return (
+
+
+  return  (
     <div className="flex min-h-screen items-center justify-center bg-muted/40 px-4">
        <div className="absolute top-4 left-4">
             <Link href="/">
@@ -116,5 +118,5 @@ export default function LoginPage() {
         </CardContent>
       </Card>
     </div>
-  );
+  ) ;<LoginClient />;
 }
