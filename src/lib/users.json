@@ -1,0 +1,21 @@
+
+{
+  "users": [
+    {
+      "id": "user_influencer_1",
+      "name": "Kashan",
+      "email": "kashandev@gmail.com",
+      "password": "kashanadmin@123",
+      "role": "influencer",
+      "avatarId": "main-user-avatar"
+    },
+    {
+      "id": "user_agency_1",
+      "name": "Workplace Head",
+      "email": "workplacehead@gmail.com",
+      "password": "Kashanagency123",
+      "role": "agency",
+      "avatarId": "contact-8"
+    }
+  ]
+}
